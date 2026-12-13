@@ -1,0 +1,403 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>حمدي محمد حمدي | ALNOWAB</title>
+<link rel="stylesheet" href="style.css">
+
+<style>
+:root{
+--cyan:#00c6ff;
+--panel:rgba(18,32,58,.9);
+--muted:#b9c7dc;
+}
+body{scroll-behavior:smooth}
+.navbar{position:sticky;top:0;z-index:20;backdrop-filter:blur(15px)}
+.hero{
+min-height:340px;text-align:center;padding:55px 20px;
+display:flex;flex-direction:column;justify-content:center;align-items:center;
+background:radial-gradient(circle at 15% 20%,#245b9b66,transparent 35%),
+radial-gradient(circle at 85% 80%,#6545c566,transparent 35%),
+linear-gradient(135deg,#071326,#101f3c,#10142b)
+}
+.hero-tag{color:#75ddff;border:1px solid #00c6ff66;border-radius:30px;padding:8px 17px}
+.hero h1{max-width:800px;font-size:clamp(27px,5vw,43px);line-height:1.6}
+.hero p{color:var(--muted);line-height:1.8}
+.page-wrap{width:min(1050px,92%);margin:auto}
+.section-heading{margin:48px 0 20px}
+.section-heading small{color:var(--cyan)}
+.section-heading h2{font-size:25px;margin:8px 0}
+.section-heading p{color:var(--muted);line-height:1.8}
+.info-grid,.timeline-grid{
+display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:15px
+}
+.info-card,.timeline-card,.research-block{
+background:var(--panel);border:1px solid #ffffff18;border-radius:17px;padding:21px
+}
+.info-card{transition:.3s}
+.info-card:hover,.timeline-card:hover{
+transform:translateY(-5px);border-color:var(--cyan)
+}
+.card-icon{font-size:27px}
+.info-card p,.timeline-card p{color:var(--muted);line-height:1.8;font-size:14px}
+.research-block{margin:17px 0;line-height:2}
+.research-block h3{color:#75ddff;margin-top:0}
+.research-block p{color:#d2dced}
+.timeline-card span{color:var(--cyan);font-size:13px}
+.timeline-card h3{margin:10px 0}
+.highlight{
+background:linear-gradient(120deg,#102c4e,#27204f);
+border:1px solid #00c6ff55;border-radius:18px;padding:23px;margin:20px 0
+}
+.highlight strong{color:#79e2ff}
+.conclusion{
+background:linear-gradient(120deg,#172c50,#27204d);
+border-right:4px solid var(--cyan);border-radius:15px;padding:22px;line-height:2
+}
+.source-list li{margin:12px 0;color:var(--muted)}
+.source-list a{color:#75ddff;text-decoration:none}
+.back-top{display:inline-block;margin:25px 0;color:#75ddff;text-decoration:none}
+@media(max-width:600px){
+.hero{min-height:300px}
+.research-block{padding:17px}
+}
+</style>
+</head>
+
+<body>
+
+<nav class="navbar">
+<div class="logo">ALNOWAB</div>
+<a href="index.html">الرئيسية</a>
+</nav>
+
+<header class="hero" id="top">
+<div class="hero-tag">المشروع البحثي | قانون مور وطاقة الخوادم</div>
+<h1>تطور المعالجات والحواسيب عبر الزمن</h1>
+<p>إعداد الطالب الأول: حمدي محمد حمدي</p>
+<p>رحلة تاريخية لفهم تطور تكنولوجيا الحوسبة وصولًا إلى المعالجات الحديثة.</p>
+</header>
+
+<main class="page-wrap">
+
+<div class="section-heading">
+<small>RESEARCH OVERVIEW</small>
+<h2>محاور البحث</h2>
+<p>كيف انتقلت الحواسيب من الأجهزة الضخمة إلى المعالجات المتطورة؟</p>
+</div>
+
+<div class="info-grid">
+<div class="info-card">
+<div class="card-icon">🖥️</div>
+<h3>بدايات الحوسبة</h3>
+<p>التعرف على الأجيال الأولى من الحواسيب.</p>
+</div>
+
+<div class="info-card">
+<div class="card-icon">🔬</div>
+<h3>ظهور الترانزستور</h3>
+<p>دوره في تطوير المكونات الإلكترونية.</p>
+</div>
+
+<div class="info-card">
+<div class="card-icon">⚙️</div>
+<h3>المعالجات الدقيقة</h3>
+<p>دمج وحدات المعالجة داخل شريحة إلكترونية.</p>
+</div>
+
+<div class="info-card">
+<div class="card-icon">📈</div>
+<h3>قانون مور</h3>
+<p>الاتجاه التاريخي لزيادة عدد الترانزستورات.</p>
+</div>
+</div>
+
+<div class="section-heading">
+<small>INTRODUCTION</small>
+<h2>مقدمة البحث</h2>
+</div>
+
+<section class="research-block">
+<p>
+شهدت الحواسيب تطورًا كبيرًا منذ ظهورها، فقد بدأت
+بأجهزة ضخمة تعتمد على مكونات إلكترونية كبيرة
+ومعقدة، ثم تطورت تدريجيًا مع ظهور الترانزستورات
+والدوائر المتكاملة والمعالجات الدقيقة.
+</p>
+<p>
+وساهم هذا التطور في زيادة سرعة المعالجة وتقليل
+حجم الأجهزة وتحسين قدرتها على تنفيذ العمليات.
+وأصبح تطور المعالجات أحد العوامل الرئيسية التي
+ساهمت في انتشار التكنولوجيا الحديثة.
+</p>
+</section>
+
+<div class="section-heading">
+<small>HISTORY OF COMPUTING</small>
+<h2>أولاً: مراحل تطور الحواسيب</h2>
+<p>محطات تاريخية رئيسية في رحلة تطور تكنولوجيا الحوسبة.</p>
+</div>
+
+<div class="timeline-grid">
+
+<div class="timeline-card">
+<span>المرحلة الأولى</span>
+<h3>الحواسيب الإلكترونية الأولى</h3>
+<p>
+اعتمدت بعض الحواسيب الأولى على الصمامات المفرغة،
+وكانت كبيرة الحجم وتحتاج إلى طاقة ومساحة كبيرتين.
+</p>
+</div>
+
+<div class="timeline-card">
+<span>المرحلة الثانية</span>
+<h3>ظهور الترانزستور</h3>
+<p>
+أدى استخدام الترانزستور بدلًا من الصمامات المفرغة
+إلى تطوير أجهزة أصغر وأكثر كفاءة وموثوقية.
+</p>
+</div>
+
+<div class="timeline-card">
+<span>المرحلة الثالثة</span>
+<h3>الدوائر المتكاملة</h3>
+<p>
+أتاحت الدوائر المتكاملة وضع عدة مكونات إلكترونية
+على شريحة واحدة، مما ساعد على تقليل الحجم
+وزيادة إمكانات المعالجة.
+</p>
+</div>
+
+<div class="timeline-card">
+<span>المرحلة الرابعة</span>
+<h3>المعالجات الدقيقة</h3>
+<p>
+أصبح من الممكن دمج وحدة المعالجة المركزية داخل
+شريحة إلكترونية، مما ساهم في انتشار الحواسيب
+الشخصية.
+</p>
+</div>
+
+<div class="timeline-card">
+<span>المرحلة الحديثة</span>
+<h3>المعالجات متعددة الأنوية</h3>
+<p>
+تطورت المعالجات لتضم أكثر من نواة معالجة،
+مما يساعد على تنفيذ مهام متعددة وتحسين الأداء.
+</p>
+</div>
+
+<div class="timeline-card">
+<span>العصر الحالي</span>
+<h3>الحوسبة المتقدمة</h3>
+<p>
+أصبحت المعالجات تُستخدم في الخوادم والهواتف
+والذكاء الاصطناعي والحوسبة السحابية.
+</p>
+</div>
+
+</div>
+
+<div class="section-heading">
+<small>MICROPROCESSORS</small>
+<h2>ثانياً: ظهور المعالجات الدقيقة</h2>
+</div>
+
+<section class="research-block">
+<h3>نقطة تحول في تاريخ الحواسيب</h3>
+<p>
+مثّل ظهور المعالجات الدقيقة تحولًا مهمًا في صناعة
+الحواسيب؛ إذ أصبح بالإمكان تنفيذ عمليات المعالجة
+من خلال شريحة إلكترونية صغيرة نسبيًا بدلًا من
+الاعتماد على وحدات منفصلة كثيرة.
+</p>
+<p>
+ومن الأمثلة التاريخية على ذلك معالج Intel 4004
+الذي أُعلن عنه عام 1971، ويُعد من أوائل المعالجات
+الدقيقة التجارية ذات الشريحة الواحدة.
+</p>
+</section>
+
+<div class="highlight">
+<h3>لماذا كان هذا التطور مهمًا؟</h3>
+<div class="info-grid">
+<div class="info-card">
+<strong>تقليل الحجم</strong>
+<p>دمج وظائف المعالجة في شريحة صغيرة.</p>
+</div>
+<div class="info-card">
+<strong>تطوير الأداء</strong>
+<p>زيادة إمكانات تنفيذ العمليات الحسابية.</p>
+</div>
+<div class="info-card">
+<strong>انتشار الحواسيب</strong>
+<p>المساهمة في ظهور الحواسيب الشخصية وتطورها.</p>
+</div>
+</div>
+</div>
+
+<div class="section-heading">
+<small>MOORE'S LAW</small>
+<h2>ثالثاً: قانون مور</h2>
+</div>
+
+<section class="research-block">
+<h3>ما المقصود بقانون مور؟</h3>
+<p>
+طرح جوردون مور عام 1965 ملاحظة حول الزيادة
+المستمرة في عدد المكونات الإلكترونية التي يمكن
+وضعها على الشريحة الواحدة.
+</p>
+<p>
+وأصبح هذا الاتجاه يُعرف باسم قانون مور، حيث
+ارتبط تاريخيًا بتضاعف عدد الترانزستورات على
+الشرائح خلال فترات زمنية تقارب عامين، مع اختلاف
+المعدل الفعلي باختلاف مراحل الصناعة.
+</p>
+<p>
+وقد ساعد هذا الاتجاه على زيادة القدرة الحاسوبية
+وتطوير معالجات أكثر تقدمًا على مدار عقود.
+</p>
+</section>
+
+<div class="highlight">
+<h3>الفكرة الأساسية لقانون مور</h3>
+<p>
+زيادة عدد الترانزستورات على الشريحة الإلكترونية
+بمرور الوقت تتيح إمكانات أكبر في تصميم المعالجات.
+</p>
+<strong>المزيد من الترانزستورات ← إمكانات معالجة أكبر</strong>
+</div>
+
+<div class="section-heading">
+<small>MODERN PROCESSORS</small>
+<h2>رابعاً: المعالجات الحديثة</h2>
+</div>
+
+<div class="info-grid">
+
+<div class="info-card">
+<div class="card-icon">🧠</div>
+<h3>المعالجات متعددة الأنوية</h3>
+<p>
+تحتوي على عدة أنوية تساعد على توزيع المهام
+وتنفيذ عمليات متعددة بكفاءة.
+</p>
+</div>
+
+<div class="info-card">
+<div class="card-icon">🤖</div>
+<h3>معالجات الذكاء الاصطناعي</h3>
+<p>
+تتضمن تصميمات متخصصة لتسريع بعض مهام
+التعلم الآلي ومعالجة البيانات.
+</p>
+</div>
+
+<div class="info-card">
+<div class="card-icon">☁️</div>
+<h3>معالجات الخوادم</h3>
+<p>
+تُصمم لتشغيل التطبيقات وقواعد البيانات
+وأحمال العمل الكبيرة لفترات طويلة.
+</p>
+</div>
+
+</div>
+
+<div class="section-heading">
+<small>ENERGY EFFICIENCY</small>
+<h2>خامساً: علاقة تطور المعالجات بالطاقة</h2>
+</div>
+
+<section class="research-block">
+<p>
+لم يقتصر تأثير تطور المعالجات على زيادة سرعة
+الحواسيب، بل امتد إلى تحسين كفاءة تنفيذ العمليات
+الحسابية واستخدام الطاقة.
+</p>
+<p>
+ومع ذلك، فإن زيادة عدد الترانزستورات لا تعني
+بالضرورة انخفاض إجمالي استهلاك الكهرباء؛
+فهذا يعتمد أيضًا على تصميم المعالج وطريقة
+تشغيله وحجم المهام التي ينفذها.
+</p>
+<p>
+وتظهر أهمية هذا الموضوع بصورة واضحة في
+الخوادم ومراكز البيانات التي تحتاج إلى قدرات
+معالجة كبيرة وأنظمة تبريد مناسبة.
+</p>
+</section>
+
+<div class="section-heading">
+<small>CONCLUSION</small>
+<h2>النتائج والخاتمة</h2>
+</div>
+
+<div class="conclusion">
+<ul>
+<li>تطورت الحواسيب من أجهزة ضخمة إلى أجهزة صغيرة ومتقدمة.</li>
+<li>ساهم ظهور الترانزستور في تحسين حجم وكفاءة المكونات الإلكترونية.</li>
+<li>مثّل ظهور المعالجات الدقيقة مرحلة مهمة في تاريخ الحوسبة.</li>
+<li>ارتبط قانون مور بالزيادة التاريخية في عدد الترانزستورات على الشرائح.</li>
+<li>أصبح تطوير كفاءة المعالجات والطاقة من أهم تحديات الحوسبة الحديثة.</li>
+</ul>
+<p>
+وفي النهاية، يوضح تاريخ تطور الحواسيب أن التقدم
+التكنولوجي يعتمد على الابتكار المستمر في تصميم
+المعالجات وتصنيعها، وأن فهم هذا التطور يساعدنا
+على فهم التحديات الحالية والمستقبلية في عالم
+الحوسبة والخوادم.
+</p>
+</div>
+
+<div class="section-heading">
+<small>REFERENCES</small>
+<h2>المصادر والمراجع</h2>
+</div>
+
+<section class="research-block">
+<ol class="source-list">
+
+<li>
+<a href="https://www.computerhistory.org/siliconengine/" target="_blank">
+Computer History Museum – The Silicon Engine
+</a>
+</li>
+
+<li>
+<a href="https://www.intel.com/content/www/us/en/history/museum-story-of-intel-4004.html" target="_blank">
+Intel – The Story of Intel 4004
+</a>
+</li>
+
+<li>
+<a href="https://doi.org/10.1109/JPROC.1998.658762" target="_blank">
+Gordon Moore – Cramming More Components onto Integrated Circuits
+</a>
+</li>
+
+<li>
+<a href="https://www.computerhistory.org/timeline/" target="_blank">
+Computer History Museum – Computer History Timeline
+</a>
+</li>
+
+</ol>
+</section>
+
+<a href="#top" class="back-top">↑ العودة إلى أعلى الصفحة</a>
+
+</main>
+
+<footer class="footer">
+<p>ALNOWAB | فريق النواب</p>
+<p>قانون مور وطاقة الخوادم</p>
+<p>إعداد الطالب الأول: حمدي محمد حمدي</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
