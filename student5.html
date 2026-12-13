@@ -1,0 +1,243 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>سيف محمد عبد الله | ALNOWAB</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .research-content {
+            max-width: 1000px;
+            margin: 35px auto;
+            padding: 20px;
+        }
+
+        .research-box {
+            background: rgba(255,255,255,0.06);
+            border: 1px solid rgba(100,150,255,0.2);
+            border-radius: 15px;
+            padding: 22px;
+            margin: 20px 0;
+        }
+
+        .research-box h2 {
+            color: #65aaff;
+            margin-bottom: 12px;
+        }
+
+        .research-box p {
+            line-height: 1.9;
+            color: #eee;
+        }
+
+        .comparison {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+            color: white;
+        }
+
+        .comparison th,
+        .comparison td {
+            border: 1px solid #45618c;
+            padding: 12px;
+            text-align: center;
+        }
+
+        .comparison th {
+            background: #183b70;
+        }
+
+        .comparison td {
+            background: rgba(255,255,255,0.05);
+        }
+
+        .highlight {
+            color: #65aaff;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+<header class="navbar">
+    <div class="logo">ALNOWAB</div>
+    <a href="index.html">الرئيسية</a>
+</header>
+
+<section class="hero">
+    <h1>GPU وTPU وكفاءة الطاقة</h1>
+    <p>كيف تساعد المعالجات المتخصصة في تطوير الحوسبة؟</p>
+    <p>إعداد الطالب: سيف محمد عبد الله</p>
+</section>
+
+<main class="research-content">
+
+    <div class="research-box">
+        <h2>مقدمة</h2>
+        <p>
+            مع التطور الكبير في الذكاء الاصطناعي وتحليل البيانات،
+            ظهرت الحاجة إلى معالجات تستطيع تنفيذ العمليات
+            الحسابية بسرعة وكفاءة. ومن أهم هذه المعالجات
+            GPU وTPU، اللذان يساعدان في تنفيذ مهام متخصصة
+            بكفاءة عالية.
+        </p>
+    </div>
+
+    <div class="research-box">
+        <h2>أولًا: ما هو CPU؟</h2>
+        <p>
+            وحدة المعالجة المركزية CPU هي الجزء الأساسي
+            المسؤول عن تنفيذ التعليمات وإدارة العمليات
+            المختلفة داخل الحاسوب.
+        </p>
+        <p>
+            تتميز بقدرتها على تنفيذ مجموعة متنوعة من المهام،
+            ولذلك تُستخدم في تشغيل أنظمة التشغيل والبرامج
+            والتطبيقات اليومية.
+        </p>
+    </div>
+
+    <div class="research-box">
+        <h2>ثانيًا: ما هو GPU؟</h2>
+        <p>
+            وحدة معالجة الرسوميات GPU صُممت لتنفيذ عدد كبير
+            من العمليات الحسابية المتشابهة بالتوازي.
+            وتُستخدم في معالجة الصور والفيديو والألعاب،
+            كما أصبحت مهمة في تدريب نماذج الذكاء الاصطناعي.
+        </p>
+        <p class="highlight">
+            أهم ميزة: تنفيذ عمليات كثيرة في الوقت نفسه.
+        </p>
+    </div>
+
+    <div class="research-box">
+        <h2>ثالثًا: ما هو TPU؟</h2>
+        <p>
+            وحدة معالجة الموترات TPU هي معالج متخصص
+            صُمم لتسريع العمليات الرياضية المستخدمة
+            في تطبيقات تعلم الآلة والذكاء الاصطناعي.
+        </p>
+        <p>
+            يساعد في تنفيذ عمليات مثل ضرب المصفوفات
+            بكفاءة، وهي عمليات أساسية في كثير من نماذج
+            الذكاء الاصطناعي.
+        </p>
+    </div>
+
+    <div class="research-box">
+        <h2>رابعًا: مقارنة بين CPU وGPU وTPU</h2>
+
+        <table class="comparison">
+            <tr>
+                <th>نوع المعالج</th>
+                <th>الاستخدام الأساسي</th>
+                <th>الميزة</th>
+            </tr>
+
+            <tr>
+                <td>CPU</td>
+                <td>المهام العامة</td>
+                <td>المرونة</td>
+            </tr>
+
+            <tr>
+                <td>GPU</td>
+                <td>الرسوميات والحوسبة المتوازية</td>
+                <td>تنفيذ عمليات كثيرة بالتوازي</td>
+            </tr>
+
+            <tr>
+                <td>TPU</td>
+                <td>عمليات الذكاء الاصطناعي</td>
+                <td>تسريع عمليات تعلم الآلة</td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="research-box">
+        <h2>خامسًا: دور GPU وTPU في توفير الطاقة</h2>
+        <p>
+            يمكن للمعالجات المتخصصة أن تنفذ بعض المهام
+            بكفاءة طاقة أفضل من استخدام معالج عام وحده،
+            لأنها مصممة لتناسب طبيعة هذه العمليات.
+        </p>
+        <p>
+            لكن ذلك لا يعني أنها تستهلك كهرباء أقل في
+            جميع الحالات؛ فالكفاءة تعتمد على نوع المهمة،
+            وحجم البيانات، وتصميم المعالج، وطريقة تشغيله.
+        </p>
+    </div>
+
+    <div class="research-box">
+        <h2>سادسًا: علاقتها بالخوادم ومراكز البيانات</h2>
+        <p>
+            تستخدم مراكز البيانات معالجات CPU وGPU وTPU
+            لتشغيل الخدمات الرقمية وتدريب نماذج الذكاء الاصطناعي.
+            ويساعد اختيار المعالج المناسب لكل مهمة على
+            تحسين الأداء والاستفادة من الطاقة بصورة أفضل.
+        </p>
+    </div>
+
+    <div class="research-box">
+        <h2>النتائج</h2>
+        <p>
+            1. تختلف وظيفة كل نوع من المعالجات.
+            <br>
+            2. تساعد وحدات GPU في الحوسبة المتوازية.
+            <br>
+            3. صُممت وحدات TPU لتسريع عمليات تعلم الآلة.
+            <br>
+            4. اختيار المعالج المناسب قد يحسن كفاءة الطاقة.
+            <br>
+            5. لا يمكن الحكم على كفاءة المعالج دون قياس الأداء والطاقة معًا.
+        </p>
+    </div>
+
+    <div class="research-box">
+        <h2>الخاتمة</h2>
+        <p>
+            تمثل معالجات GPU وTPU خطوة مهمة في تطور
+            الحوسبة الحديثة، حيث تساعد على تنفيذ المهام
+            المتخصصة بسرعة وكفاءة. ويظل الاستخدام الذكي
+            لهذه التقنيات عاملًا مهمًا في تقليل استهلاك
+            الطاقة داخل مراكز البيانات.
+        </p>
+    </div>
+
+    <div class="research-box">
+        <h2>المصادر</h2>
+        <p>
+            1. NVIDIA – GPU Technology:
+            <br>
+            <a href="https://www.nvidia.com/"
+               target="_blank">الموقع الرسمي</a>
+            <br><br>
+
+            2. Google Cloud – TPU:
+            <br>
+            <a href="https://cloud.google.com/tpu"
+               target="_blank">شرح وحدات TPU</a>
+            <br><br>
+
+            3. Google for Developers:
+            <br>
+            <a href="https://developers.google.com/"
+               target="_blank">الموقع الرسمي</a>
+        </p>
+    </div>
+
+</main>
+
+<footer>
+    <p>ALNOWAB Research Team © 2026</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
