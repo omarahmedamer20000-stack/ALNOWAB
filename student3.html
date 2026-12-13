@@ -1,0 +1,400 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>إياد راضي علي | ALNOWAB</title>
+<link rel="stylesheet" href="style.css">
+
+<style>
+:root{
+--cyan:#00c6ff;
+--panel:rgba(18,32,58,.9);
+--muted:#b9c7dc;
+}
+body{scroll-behavior:smooth}
+.navbar{position:sticky;top:0;z-index:20;backdrop-filter:blur(15px)}
+.hero{
+min-height:340px;text-align:center;padding:55px 20px;
+display:flex;flex-direction:column;justify-content:center;align-items:center;
+background:radial-gradient(circle at 15% 20%,#245b9b66,transparent 35%),
+radial-gradient(circle at 85% 80%,#6545c566,transparent 35%),
+linear-gradient(135deg,#071326,#101f3c,#10142b)
+}
+.hero-tag{color:#75ddff;border:1px solid #00c6ff66;border-radius:30px;padding:8px 17px}
+.hero h1{max-width:800px;font-size:clamp(27px,5vw,43px);line-height:1.6}
+.hero p{color:var(--muted);line-height:1.8}
+.page-wrap{width:min(1050px,92%);margin:auto}
+.section-heading{margin:48px 0 20px}
+.section-heading small{color:var(--cyan)}
+.section-heading h2{font-size:25px;margin:8px 0}
+.section-heading p{color:var(--muted);line-height:1.8}
+.info-grid,.question-grid{
+display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:15px
+}
+.info-card,.question-card,.research-block{
+background:var(--panel);border:1px solid #ffffff18;border-radius:17px;padding:21px
+}
+.info-card{transition:.3s}
+.info-card:hover{transform:translateY(-5px);border-color:var(--cyan)}
+.card-icon{font-size:27px}
+.info-card p,.question-card p{color:var(--muted);line-height:1.8;font-size:14px}
+.research-block{margin:17px 0;line-height:2}
+.research-block h3{color:#75ddff;margin-top:0}
+.research-block p{color:#d2dced}
+.question-card span{color:var(--cyan);font-size:12px}
+.question-card h3{font-size:17px}
+.timeline{border-right:2px solid #00c6ff66;margin:20px 12px;padding-right:25px}
+.timeline-item{position:relative;margin:22px 0}
+.timeline-item:before{
+content:"";position:absolute;right:-33px;top:8px;width:13px;height:13px;
+border-radius:50%;background:var(--cyan);box-shadow:0 0 14px #00c6ff
+}
+.timeline-item p{color:var(--muted);margin:5px 0;line-height:1.8}
+.highlight{
+background:linear-gradient(120deg,#102c4e,#27204f);
+border:1px solid #00c6ff55;border-radius:18px;padding:23px;margin:20px 0
+}
+.highlight strong{color:#79e2ff}
+.analysis-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}
+.analysis-item{background:#07172d99;border-radius:12px;padding:15px}
+.analysis-item strong{display:block;color:#79e2ff;font-size:20px}
+.analysis-item p{color:var(--muted);font-size:13px}
+.conclusion{
+background:linear-gradient(120deg,#172c50,#27204d);
+border-right:4px solid var(--cyan);border-radius:15px;padding:22px;line-height:2
+}
+.source-list li{margin:12px 0;color:var(--muted)}
+.source-list a{color:#75ddff;text-decoration:none}
+.note{color:var(--muted);font-size:12px;line-height:1.8}
+@media(max-width:600px){
+.hero{min-height:300px}
+.research-block{padding:17px}
+}
+</style>
+</head>
+
+<body>
+
+<nav class="navbar">
+<div class="logo">ALNOWAB</div>
+<a href="index.html">الرئيسية</a>
+</nav>
+
+<header class="hero" id="top">
+<div class="hero-tag">المشروع البحثي | قانون مور وطاقة الخوادم</div>
+<h1>الخدمات الرقمية والطلب المتزايد على الحوسبة</h1>
+<p>إعداد الطالب الثالث: إياد راضي علي</p>
+<p>دراسة آراء المستخدمين حول انتشار الخدمات الرقمية وتأثيرها على احتياجات الحوسبة.</p>
+</header>
+
+<main class="page-wrap">
+
+<div class="section-heading">
+<small>RESEARCH OVERVIEW</small>
+<h2>محاور البحث</h2>
+<p>كيف غيّرت الخدمات الرقمية طريقة استخدامنا للتكنولوجيا؟</p>
+</div>
+
+<div class="info-grid">
+<div class="info-card">
+<div class="card-icon">📱</div>
+<h3>الخدمات الرقمية</h3>
+<p>التطبيقات والمنصات التي نستخدمها يوميًا عبر الإنترنت.</p>
+</div>
+
+<div class="info-card">
+<div class="card-icon">☁️</div>
+<h3>الحوسبة السحابية</h3>
+<p>توفير التخزين والمعالجة من خلال خوادم متصلة بالشبكة.</p>
+</div>
+
+<div class="info-card">
+<div class="card-icon">📈</div>
+<h3>زيادة الطلب</h3>
+<p>ارتفاع احتياجات المستخدمين من البيانات والخدمات الرقمية.</p>
+</div>
+
+<div class="info-card">
+<div class="card-icon">📊</div>
+<h3>استطلاع الرأي</h3>
+<p>جمع آراء المستخدمين وتحليل أنماط استخدامهم للتكنولوجيا.</p>
+</div>
+</div>
+
+<div class="section-heading">
+<small>INTRODUCTION</small>
+<h2>مقدمة البحث</h2>
+</div>
+
+<section class="research-block">
+<p>
+أصبحت الخدمات الرقمية جزءًا أساسيًا من الحياة اليومية،
+حيث يعتمد الأفراد والمؤسسات على الإنترنت في التعليم
+والتواصل والعمل والتسوق والترفيه.
+</p>
+<p>
+ومع انتشار هذه الخدمات، تزداد كميات البيانات التي يتم
+إنشاؤها ونقلها وتخزينها ومعالجتها، مما يرفع الحاجة إلى
+قدرات حاسوبية أكبر وخوادم أكثر كفاءة.
+</p>
+<p>
+يهدف هذا الجزء من البحث إلى دراسة آراء المستخدمين
+حول استخدام الخدمات الرقمية، وفهم العلاقة بين انتشارها
+وزيادة الطلب على الحوسبة والطاقة.
+</p>
+</section>
+
+<div class="section-heading">
+<small>DIGITAL SERVICES</small>
+<h2>أولاً: ما الخدمات الرقمية؟</h2>
+</div>
+
+<div class="question-grid">
+<div class="question-card">
+<span>SERVICE 01</span>
+<h3>التعليم الإلكتروني</h3>
+<p>منصات التعلم والمحاضرات الرقمية والاختبارات الإلكترونية.</p>
+</div>
+
+<div class="question-card">
+<span>SERVICE 02</span>
+<h3>التواصل الاجتماعي</h3>
+<p>التطبيقات التي تتيح تبادل الرسائل والصور ومقاطع الفيديو.</p>
+</div>
+
+<div class="question-card">
+<span>SERVICE 03</span>
+<h3>التخزين السحابي</h3>
+<p>حفظ الملفات والوصول إليها من أجهزة مختلفة عبر الإنترنت.</p>
+</div>
+
+<div class="question-card">
+<span>SERVICE 04</span>
+<h3>الخدمات الحكومية والمالية</h3>
+<p>تنفيذ المعاملات والخدمات إلكترونيًا بدلًا من الطرق التقليدية.</p>
+</div>
+</div>
+
+<div class="section-heading">
+<small>COMPUTING DEMAND</small>
+<h2>ثانياً: كيف تؤدي الخدمات الرقمية إلى زيادة الطلب على الحوسبة؟</h2>
+</div>
+
+<section class="research-block">
+<h3>من استخدام التطبيق إلى عمل الخادم</h3>
+<p>
+عندما يستخدم شخص تطبيقًا رقميًا، قد يحتاج التطبيق
+إلى التواصل مع خادم لمعالجة طلبه أو استرجاع البيانات
+أو تخزين المعلومات.
+</p>
+<p>
+ومع زيادة عدد المستخدمين والعمليات، تحتاج الشركات
+إلى موارد حاسوبية أكبر لتقديم الخدمات بسرعة واستقرار.
+وقد يؤدي ذلك إلى زيادة عدد الخوادم أو تطوير قدراتها.
+</p>
+</section>
+
+<div class="highlight">
+<h3>سلسلة تأثير الخدمات الرقمية</h3>
+<div class="analysis-grid">
+<div class="analysis-item">
+<strong>01</strong>
+<p>زيادة مستخدمي الخدمات الرقمية</p>
+</div>
+<div class="analysis-item">
+<strong>02</strong>
+<p>زيادة الطلب على البيانات</p>
+</div>
+<div class="analysis-item">
+<strong>03</strong>
+<p>ارتفاع احتياجات المعالجة والتخزين</p>
+</div>
+<div class="analysis-item">
+<strong>04</strong>
+<p>زيادة أهمية كفاءة الخوادم والطاقة</p>
+</div>
+</div>
+</div>
+
+<div class="section-heading">
+<small>RESEARCH METHODOLOGY</small>
+<h2>ثالثاً: منهجية استطلاع الرأي</h2>
+</div>
+
+<section class="research-block">
+<h3>كيف يتم تنفيذ الاستطلاع؟</h3>
+<p>
+يعتمد الاستطلاع على جمع آراء مجموعة من المستخدمين
+من خلال أسئلة واضحة حول الخدمات الرقمية ومدى
+استخدامهم لها وتأثيرها في حياتهم اليومية.
+</p>
+
+<div class="timeline">
+<div class="timeline-item">
+<h4>الخطوة الأولى: إعداد الأسئلة</h4>
+<p>اختيار أسئلة تقيس استخدام الخدمات الرقمية وتكرارها.</p>
+</div>
+<div class="timeline-item">
+<h4>الخطوة الثانية: جمع الإجابات</h4>
+<p>نشر الاستبيان إلكترونيًا وإتاحة الفرصة للمشاركين للإجابة.</p>
+</div>
+<div class="timeline-item">
+<h4>الخطوة الثالثة: تنظيم البيانات</h4>
+<p>تجميع الإجابات وتصنيفها حسب كل سؤال.</p>
+</div>
+<div class="timeline-item">
+<h4>الخطوة الرابعة: تحليل النتائج</h4>
+<p>استخدام الجداول والرسوم البيانية لاستخلاص النتائج.</p>
+</div>
+</div>
+</section>
+
+<div class="section-heading">
+<small>SURVEY QUESTIONS</small>
+<h2>رابعاً: أسئلة استطلاع الرأي</h2>
+<p>نماذج للأسئلة التي يمكن استخدامها في الاستبيان.</p>
+</div>
+
+<div class="question-grid">
+
+<div class="question-card">
+<span>QUESTION 01</span>
+<h3>كم مرة تستخدم الخدمات الرقمية يوميًا؟</h3>
+<p>لقياس مدى اعتماد المستخدمين على التطبيقات والمنصات الإلكترونية.</p>
+</div>
+
+<div class="question-card">
+<span>QUESTION 02</span>
+<h3>ما أكثر الخدمات الرقمية التي تستخدمها؟</h3>
+<p>للتعرف على أنواع الخدمات الأكثر استخدامًا بين المشاركين.</p>
+</div>
+
+<div class="question-card">
+<span>QUESTION 03</span>
+<h3>هل تعتمد على التخزين السحابي؟</h3>
+<p>لفهم مدى استخدام خدمات تخزين البيانات عبر الإنترنت.</p>
+</div>
+
+<div class="question-card">
+<span>QUESTION 04</span>
+<h3>هل لاحظت زيادة اعتمادك على الخدمات الرقمية؟</h3>
+<p>لقياس التغير في أنماط الاستخدام بمرور الوقت.</p>
+</div>
+
+<div class="question-card">
+<span>QUESTION 05</span>
+<h3>هل تؤثر سرعة الإنترنت في استخدامك للخدمات؟</h3>
+<p>للتعرف على العوامل التي تؤثر في تجربة المستخدم.</p>
+</div>
+
+<div class="question-card">
+<span>QUESTION 06</span>
+<h3>هل ترى أن زيادة الخدمات الرقمية تتطلب خوادم أكثر؟</h3>
+<p>لقياس وعي المشاركين بالعلاقة بين الخدمات والبنية التحتية.</p>
+</div>
+
+<div class="question-card">
+<span>QUESTION 07</span>
+<h3>هل تهتم بكفاءة الطاقة في مراكز البيانات؟</h3>
+<p>للتعرف على اهتمام المستخدمين بالجانب البيئي والتقني.</p>
+</div>
+
+</div>
+
+<div class="section-heading">
+<small>RESULTS ANALYSIS</small>
+<h2>خامساً: تحليل نتائج الاستطلاع</h2>
+</div>
+
+<section class="research-block">
+<h3>كيف نستفيد من الإجابات؟</h3>
+<p>
+بعد جمع الإجابات، يتم حساب عدد المشاركين في كل اختيار
+ونسبته من إجمالي المشاركين، ثم عرض النتائج باستخدام
+الأعمدة أو الدوائر البيانية.
+</p>
+<p>
+ويمكن مقارنة مدى استخدام الخدمات الرقمية بآراء
+المشاركين حول زيادة احتياجات الخوادم واستهلاك الطاقة.
+ويساعد ذلك على فهم وعي المستخدمين بالعلاقة بين
+التكنولوجيا والبنية التحتية الرقمية.
+</p>
+<div class="highlight">
+<strong>تنبيه بحثي مهم:</strong>
+<p>
+يجب إدراج الأرقام والنسب الفعلية بعد جمع إجابات
+الاستبيان، ولا يجوز اعتبار أي نتائج افتراضية نتائج
+حقيقية للمشاركين.
+</p>
+</div>
+</section>
+
+<div class="section-heading">
+<small>CONNECTION TO MOORE'S LAW</small>
+<h2>سادساً: العلاقة بقانون مور وطاقة الخوادم</h2>
+</div>
+
+<section class="research-block">
+<p>
+يساهم تطور المعالجات في توفير قدرة حاسوبية أكبر
+وتحسين كفاءة تنفيذ العمليات. لكن انتشار الخدمات
+الرقمية يؤدي في الوقت نفسه إلى زيادة حجم العمل
+المطلوب من الخوادم.
+</p>
+<p>
+لذلك فإن تحسين كفاءة المعالجات يجب أن يصاحبه
+تطوير في إدارة مراكز البيانات والتبريد والطاقة،
+حتى يمكن تلبية الطلب المتزايد دون إهدار الموارد.
+</p>
+</section>
+
+<div class="section-heading">
+<small>CONCLUSION</small>
+<h2>النتائج والخاتمة</h2>
+</div>
+
+<div class="conclusion">
+<ul>
+<li>أصبحت الخدمات الرقمية جزءًا أساسيًا من الحياة اليومية.</li>
+<li>زيادة استخدام التطبيقات تؤدي إلى ارتفاع احتياجات معالجة البيانات وتخزينها.</li>
+<li>تعتمد الخدمات الرقمية على بنية تحتية من الخوادم ومراكز البيانات.</li>
+<li>تحسين كفاءة الخوادم يساعد على مواجهة الطلب المتزايد على الحوسبة.</li>
+<li>يساعد استطلاع الرأي على فهم سلوك المستخدمين ووعيهم بالتكنولوجيا.</li>
+</ul>
+<p>
+وفي النهاية، لا يمكن النظر إلى تطور الخدمات الرقمية
+بمعزل عن الخوادم التي تدعمها؛ فكلما زاد الاعتماد على
+التكنولوجيا، ازدادت أهمية تطوير بنية تحتية حاسوبية
+قادرة على تقديم الخدمات بكفاءة واستدامة.
+</p>
+</div>
+
+<div class="section-heading">
+<small>REFERENCES</small>
+<h2>المصادر والمراجع</h2>
+</div>
+
+<section class="research-block">
+<ol class="source-list">
+<li><a href="https://www.iea.org/" target="_blank">International Energy Agency – الطاقة والتكنولوجيا.</a></li>
+<li><a href="https://www.energy.gov/" target="_blank">U.S. Department of Energy – كفاءة الطاقة.</a></li>
+<li><a href="https://www.itu.int/" target="_blank">International Telecommunication Union – الاتصالات الرقمية.</a></li>
+<li><a href="https://www.google.com/forms/about/" target="_blank">Google Forms – إنشاء الاستبيانات الإلكترونية.</a></li>
+</ol>
+</section>
+
+<a href="#top" class="back-top">↑ العودة إلى أعلى الصفحة</a>
+
+</main>
+
+<footer class="footer">
+<p>ALNOWAB | فريق النواب</p>
+<p>قانون مور وطاقة الخوادم</p>
+<p>إعداد الطالب الثالث: إياد راضي علي</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
