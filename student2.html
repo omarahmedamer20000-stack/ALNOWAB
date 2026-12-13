@@ -1,0 +1,313 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>عمر أحمد عامر | ALNOWAB</title>
+<link rel="stylesheet" href="style.css">
+
+<style>
+:root {
+--cyan:#00c6ff;
+--panel:rgba(18,32,58,.9);
+--muted:#b9c7dc;
+}
+body{scroll-behavior:smooth}
+.navbar{position:sticky;top:0;z-index:20;backdrop-filter:blur(15px)}
+.hero{
+min-height:340px;text-align:center;padding:55px 20px;
+display:flex;flex-direction:column;justify-content:center;align-items:center;
+background:radial-gradient(circle at 15% 20%,#245b9b66,transparent 35%),
+radial-gradient(circle at 85% 80%,#6545c566,transparent 35%),
+linear-gradient(135deg,#071326,#101f3c,#10142b)
+}
+.hero-tag{color:#75ddff;border:1px solid #00c6ff66;border-radius:30px;padding:8px 17px}
+.hero h1{max-width:800px;font-size:clamp(27px,5vw,43px);line-height:1.6}
+.hero p{color:var(--muted);line-height:1.8}
+.page-wrap{width:min(1050px,92%);margin:auto}
+.section-heading{margin:48px 0 20px}
+.section-heading small{color:var(--cyan)}
+.section-heading h2{font-size:25px;margin:8px 0}
+.section-heading p{color:var(--muted);line-height:1.8}
+.info-grid,.challenge-grid{
+display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:15px
+}
+.info-card,.challenge,.research-block{
+background:var(--panel);border:1px solid #ffffff18;border-radius:17px;padding:21px
+}
+.info-card{transition:.3s}
+.info-card:hover{transform:translateY(-5px);border-color:var(--cyan)}
+.card-icon{font-size:27px}
+.info-card p,.challenge p{color:var(--muted);line-height:1.8;font-size:14px}
+.challenge span{color:var(--cyan);font-size:12px}
+.research-block{margin:17px 0;line-height:2}
+.research-block h3{color:#75ddff;margin-top:0}
+.research-block p{color:#d2dced}
+.equation-box{
+text-align:center;background:linear-gradient(120deg,#102c4e,#27204f);
+border:1px solid #00c6ff55;border-radius:18px;padding:25px;margin:20px 0
+}
+.equation{direction:ltr;font-size:clamp(26px,5vw,40px);color:#79e2ff;font-weight:bold}
+.symbol-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:10px;margin-top:20px}
+.symbol{background:#07172d99;border-radius:12px;padding:12px}
+.symbol strong{display:block;color:#79e2ff;font-size:21px}
+.symbol small{color:var(--muted)}
+.lab{background:linear-gradient(145deg,#122846,#171c3e);border:1px solid #00c6ff55;border-radius:18px;padding:22px}
+.control-row{margin:18px 0}
+.control-row label{display:flex;justify-content:space-between;margin-bottom:10px}
+.control-row input{width:100%;accent-color:var(--cyan)}
+.result{text-align:center;background:#07162d;border-radius:14px;padding:17px}
+.result strong{display:block;color:#75ddff;font-size:34px;direction:ltr}
+.note{color:var(--muted);font-size:12px;line-height:1.8}
+.conclusion{background:linear-gradient(120deg,#172c50,#27204d);border-right:4px solid var(--cyan);border-radius:15px;padding:22px;line-height:2}
+.source-list li{margin:12px 0;color:var(--muted)}
+.source-list a{color:#75ddff;text-decoration:none}
+@media(max-width:600px){.hero{min-height:300px}.research-block,.lab{padding:17px}}
+</style>
+</head>
+
+<body>
+
+<nav class="navbar">
+<div class="logo">ALNOWAB</div>
+<a href="index.html">الرئيسية</a>
+</nav>
+
+<header class="hero" id="top">
+<div class="hero-tag">المشروع البحثي | قانون مور وطاقة الخوادم</div>
+<h1>التحديات الفيزيائية لتصغير المعالجات وأثرها على استهلاك الطاقة</h1>
+<p>إعداد الطالب الثاني: عمر أحمد عامر</p>
+</header>
+
+<main class="page-wrap">
+
+<div class="section-heading">
+<small>RESEARCH OVERVIEW</small>
+<h2>محاور البحث</h2>
+<p>التحديات التي تواجه المعالجات الحديثة وتأثيرها على كفاءة الطاقة.</p>
+</div>
+
+<div class="info-grid">
+<div class="info-card">
+<div class="card-icon">⚡</div>
+<h3>تيارات التسرب</h3>
+<p>فقد جزء من الطاقة داخل الترانزستورات.</p>
+</div>
+<div class="info-card">
+<div class="card-icon">🌡️</div>
+<h3>الحرارة</h3>
+<p>تحديات التخلص من الحرارة الناتجة عن التشغيل.</p>
+</div>
+<div class="info-card">
+<div class="card-icon">🔬</div>
+<h3>الجهد والتردد</h3>
+<p>عوامل تؤثر في القدرة الكهربائية المستهلكة.</p>
+</div>
+<div class="info-card">
+<div class="card-icon">🖥️</div>
+<h3>الخوادم</h3>
+<p>أهمية تحسين كفاءة الطاقة في مراكز البيانات.</p>
+</div>
+</div>
+
+<div class="section-heading">
+<small>INTRODUCTION</small>
+<h2>مقدمة البحث</h2>
+</div>
+
+<section class="research-block">
+<p>
+ساهم تصغير الترانزستورات في زيادة القدرة الحاسوبية للمعالجات،
+وهو ما يرتبط بقانون مور. لكن هذا التطور صاحبه ظهور تحديات
+فيزيائية، أبرزها تسرب التيار وارتفاع الحرارة وزيادة صعوبة
+إدارة الطاقة. وتزداد أهمية هذه التحديات في الخوادم التي
+تعمل بصورة مستمرة وتعالج كميات كبيرة من البيانات.
+</p>
+</section>
+
+<div class="section-heading">
+<small>PHYSICAL CHALLENGES</small>
+<h2>التحديات الفيزيائية الرئيسية</h2>
+</div>
+
+<div class="challenge-grid">
+<div class="challenge">
+<span>CHALLENGE 01</span>
+<h3>تيارات التسرب الكهربائي</h3>
+<p>
+قد يمر تيار كهربائي غير مرغوب فيه داخل الترانزستور
+حتى في حالة الإيقاف. وتزداد أهمية التحكم في هذه
+الظاهرة مع تصغير أبعاد المكونات الإلكترونية.
+</p>
+</div>
+
+<div class="challenge">
+<span>CHALLENGE 02</span>
+<h3>ارتفاع درجة الحرارة</h3>
+<p>
+تتحول أجزاء من الطاقة المستهلكة إلى حرارة،
+ومع زيادة كثافة المكونات تصبح إدارة الحرارة
+ضرورية للحفاظ على استقرار أداء المعالج.
+</p>
+</div>
+</div>
+
+<div class="section-heading">
+<small>POWER EQUATION</small>
+<h2>معادلة استهلاك الطاقة</h2>
+<p>توضح العلاقة التقريبية للقدرة الديناميكية في الدوائر الإلكترونية:</p>
+</div>
+
+<div class="equation-box">
+<div class="equation">P = α × C × V² × f</div>
+<p>القدرة الديناميكية</p>
+<div class="symbol-grid">
+<div class="symbol"><strong>α</strong><small>نشاط الدوائر</small></div>
+<div class="symbol"><strong>C</strong><small>السعة الكهربائية</small></div>
+<div class="symbol"><strong>V²</strong><small>مربع الجهد</small></div>
+<div class="symbol"><strong>f</strong><small>التردد</small></div>
+</div>
+</div>
+
+<section class="research-block">
+<h3>ماذا تعني المعادلة؟</h3>
+<p>
+توضح المعادلة أن القدرة الديناميكية تتأثر بالجهد
+وتردد التشغيل ونشاط الدوائر. ويؤثر الجهد بصورة
+خاصة لأنه يدخل في المعادلة مرفوعًا للأس 2.
+لكن هذه العلاقة لا تمثل وحدها الاستهلاك الكلي للمعالج.
+</p>
+</section>
+
+<div class="section-heading">
+<small>INTERACTIVE LAB</small>
+<h2>مختبر تفاعلي لاستهلاك الطاقة</h2>
+<p>غيّر الجهد والتردد ولاحظ اختلاف القدرة النسبية.</p>
+</div>
+
+<div class="lab">
+<div class="control-row">
+<label><span>الجهد الكهربائي</span><strong id="voltageValue">1.0 V</strong></label>
+<input id="voltage" type="range" min="0.5" max="1.5" step="0.1" value="1">
+</div>
+
+<div class="control-row">
+<label><span>تردد التشغيل</span><strong id="frequencyValue">1.0 GHz</strong></label>
+<input id="frequency" type="range" min="0.5" max="2" step="0.1" value="1">
+</div>
+
+<div class="result">
+<p>القدرة الديناميكية النسبية</p>
+<strong id="powerResult">100%</strong>
+<p class="note" id="powerExplanation">القيمة الأساسية للمقارنة.</p>
+</div>
+<p class="note">
+محاكاة تعليمية مبسطة تفترض ثبات السعة ومعدل نشاط الدوائر،
+ولا تمثل قياسًا حقيقيًا لمعالج محدد.
+</p>
+</div>
+
+<div class="section-heading">
+<small>SERVER IMPACT</small>
+<h2>تأثير التحديات على الخوادم</h2>
+</div>
+
+<section class="research-block">
+<p>
+تعمل الخوادم لفترات طويلة داخل مراكز البيانات، ولذلك
+يؤدي ارتفاع استهلاك المعالجات للطاقة إلى زيادة متطلبات
+التبريد وتكاليف التشغيل. ولا يقتصر استهلاك مركز البيانات
+على المعالج، بل يشمل الذاكرة والتخزين والشبكات والتبريد.
+</p>
+<p>
+ومن أهم وسائل تحسين الكفاءة تطوير المعالجات، وإدارة
+الأحمال الحسابية، وتحسين أنظمة التبريد وإدارة الطاقة.
+</p>
+</section>
+
+<div class="section-heading">
+<small>RESEARCH ANALYSIS</small>
+<h2>تحليل العلاقة بقانون مور</h2>
+</div>
+
+<section class="research-block">
+<p>
+لا يعني تصغير الترانزستورات بالضرورة انخفاض إجمالي
+استهلاك الكهرباء دائمًا؛ فقد تتحسن كفاءة العملية الحسابية
+الواحدة، بينما يرتفع الاستهلاك الكلي بسبب زيادة عدد
+الخوادم والمهام الرقمية. لذلك يجب التمييز بين كفاءة
+المعالج واستهلاك مركز البيانات بالكامل.
+</p>
+</section>
+
+<div class="section-heading">
+<small>CONCLUSION</small>
+<h2>النتائج والخاتمة</h2>
+</div>
+
+<div class="conclusion">
+<ul>
+<li>تصغير الترانزستورات يساهم في تطوير المعالجات، لكنه يفرض تحديات فيزيائية.</li>
+<li>تيارات التسرب والحرارة من العوامل المؤثرة في كفاءة الطاقة.</li>
+<li>الجهد والتردد يؤثران في القدرة الديناميكية المستهلكة.</li>
+<li>كفاءة الخوادم تعتمد على المعالج والتبريد وبقية مكونات النظام.</li>
+</ul>
+<p>
+وفي النهاية، فإن تطوير خوادم أكثر كفاءة يتطلب تحقيق
+التوازن بين الأداء وسرعة المعالجة واستهلاك الطاقة،
+مع الاهتمام بالتبريد وإدارة الموارد.
+</p>
+</div>
+
+<div class="section-heading">
+<small>REFERENCES</small>
+<h2>المصادر والمراجع</h2>
+</div>
+
+<section class="research-block">
+<ol class="source-list">
+<li><a href="https://www.energy.gov/" target="_blank">U.S. Department of Energy – كفاءة الطاقة.</a></li>
+<li><a href="https://www.intel.com/" target="_blank">Intel – تقنيات المعالجات وأشباه الموصلات.</a></li>
+<li><a href="https://www.ieee.org/" target="_blank">IEEE – الأبحاث الهندسية والإلكترونية.</a></li>
+<li><a href="https://www.computerhistory.org/" target="_blank">Computer History Museum – تاريخ الحوسبة.</a></li>
+</ol>
+</section>
+
+<a href="#top" class="back-top">↑ العودة إلى أعلى الصفحة</a>
+
+</main>
+
+<footer class="footer">
+<p>ALNOWAB | فريق النواب</p>
+<p>قانون مور وطاقة الخوادم</p>
+<p>إعداد الطالب الثاني: عمر أحمد عامر</p>
+</footer>
+
+<script>
+const voltage=document.getElementById("voltage");
+const frequency=document.getElementById("frequency");
+
+function updatePower(){
+const v=Number(voltage.value);
+const f=Number(frequency.value);
+const result=v*v*f*100;
+
+document.getElementById("voltageValue").textContent=v.toFixed(1)+" V";
+document.getElementById("frequencyValue").textContent=f.toFixed(1)+" GHz";
+document.getElementById("powerResult").textContent=result.toFixed(1)+"%";
+
+document.getElementById("powerExplanation").textContent=
+result>100?"القدرة النسبية أعلى من القيمة الأساسية.":
+result<100?"القدرة النسبية أقل من القيمة الأساسية.":
+"القيمة الأساسية للمقارنة.";
+}
+
+voltage.addEventListener("input",updatePower);
+frequency.addEventListener("input",updatePower);
+updatePower();
+</script>
+
+<script src="script.js"></script>
+</body>
+</html>
