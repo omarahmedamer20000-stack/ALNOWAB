@@ -1,0 +1,260 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Cairo', sans-serif;
+    background: #0b1020;
+    color: #ffffff;
+    direction: rtl;
+}
+
+/* Navigation */
+
+.navbar {
+    width: 100%;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #10172d;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 1px solid #303b5d;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: 900;
+    color: #a78bfa;
+    letter-spacing: 2px;
+}
+
+nav {
+    display: flex;
+    gap: 20px;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #a78bfa;
+}
+
+/* Main Section */
+
+.hero {
+    min-height: 550px;
+    padding: 90px 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background: radial-gradient(circle, #35205f, #10172d 65%, #0b1020);
+}
+
+.tag {
+    color: #a78bfa;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.hero h1 {
+    font-size: 55px;
+    line-height: 1.6;
+    margin: 20px 0;
+    font-weight: 900;
+    color: #ffffff;
+}
+
+.subtitle {
+    color: #c4c8d8;
+    font-size: 17px;
+    margin-bottom: 30px;
+}
+
+.main-btn {
+    background: #7c3aed;
+    padding: 13px 35px;
+    border-radius: 30px;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.main-btn:hover {
+    background: #5b21b6;
+    transform: translateY(-4px);
+}
+
+/* Team Section */
+
+.team {
+    padding: 80px 8%;
+    text-align: center;
+}
+
+.team h2,
+.about h2 {
+    font-size: 32px;
+    margin: 15px 0;
+}
+
+.team > p:not(.tag) {
+    color: #9ca3af;
+    margin-bottom: 30px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 22px;
+    margin-top: 35px;
+}
+
+.card {
+    background: #19233d;
+    border: 1px solid #303b5d;
+    border-radius: 18px;
+    padding: 30px 20px;
+    text-align: right;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    border-color: #a78bfa;
+    box-shadow: 0 10px 30px rgba(124, 58, 237, 0.2);
+}
+
+.card span {
+    color: #a78bfa;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.card h3 {
+    font-size: 18px;
+    margin: 15px 0 8px;
+}
+
+.card p {
+    color: #aab2c5;
+    font-size: 13px;
+    min-height: 45px;
+}
+
+.card button {
+    border: none;
+    background: #35205f;
+    color: #ffffff;
+    padding: 11px 18px;
+    border-radius: 9px;
+    margin-top: 20px;
+    font-family: 'Cairo', sans-serif;
+    cursor: pointer;
+}
+
+/* About Section */
+
+.about {
+    margin: 40px 8%;
+    padding: 50px 30px;
+    text-align: center;
+    background: #151d34;
+    border: 1px solid #303b5d;
+    border-radius: 20px;
+}
+
+.about p {
+    color: #c0c7d8;
+    line-height: 2.2;
+    max-width: 750px;
+    margin: 20px auto 0;
+}
+
+/* Footer */
+
+footer {
+    text-align: center;
+    padding: 40px 15px;
+    background: #080c18;
+    border-top: 1px solid #252c45;
+}
+
+footer h3 {
+    color: #a78bfa;
+    font-size: 25px;
+}
+
+footer p {
+    color: #8b93a7;
+    font-size: 13px;
+    margin-top: 8px;
+}
+
+/* Mobile */
+
+@media screen and (max-width: 600px) {
+
+    .navbar {
+        padding: 15px;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    nav {
+        gap: 15px;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    .hero {
+        min-height: 480px;
+        padding: 60px 15px;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .subtitle {
+        font-size: 14px;
+    }
+
+    .team {
+        padding: 60px 18px;
+    }
+
+    .team h2,
+    .about h2 {
+        font-size: 26px;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .about {
+        margin: 25px 15px;
+    }
+}
